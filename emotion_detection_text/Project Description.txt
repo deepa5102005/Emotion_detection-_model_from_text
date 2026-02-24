@@ -1,0 +1,27 @@
+Title of the Project
+
+Emotion Detection System using NLP and BERT
+
+Brief Description
+
+Problem: Understanding human emotions from text is challenging but essential for sentiment analysis, chatbots, and user engagement applications.
+
+Solution: I developed an Emotion Detection System using a fine-tuned BERT Transformer model that classifies text into six emotions (happy, sad, angry, fear, surprise, neutral). The model is integrated into a Streamlit web application where users can input sentences and receive instant, color-coded predictions.
+
+Tech Stack: Python, Hugging Face Transformers, BERT, Streamlit, Pandas, NumPy
+
+My Role
+
+Collected and preprocessed the dataset.
+
+Fine-tuned the BERT model for multi-class emotion classification.
+
+Built the Streamlit web app for real-time predictions.
+
+Designed a simple, user-friendly UI with color-coded outputs.
+
+Documented the workflow and uploaded full code to GitHub.
+
+GitHub Link
+
+👉 https://github.com/Lekshman11/emotion-detection-using-NLP
